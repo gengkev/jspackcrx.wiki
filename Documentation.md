@@ -1,6 +1,6 @@
 How to use JSPackCrx in your web app.
 
-Copied manually from [https://code.google.com/p/jspackcrx/wiki/Documentation] and converted manually to Markdown.
+Copied manually from [Dependencies](https://code.google.com/p/jspackcrx/wiki/Documentation) and converted manually to Markdown.
 
 ***
 
